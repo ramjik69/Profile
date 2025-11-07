@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Profil Ramzi Fitrah</title>
+    <style>
+        /* ===== Gaya Umum Halaman ===== */
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Poppins', sans-serif;
+            background: linear-gradient(135deg, #6a11cb, #2575fc);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        /* ===== Kartu Profil ===== */
+        .card {
+            background-color: #fff;
+            width: 380px;
+            padding: 35px 25px;
+            border-radius: 20px;
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.25);
+            text-align: center;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 35px rgba(0, 0, 0, 0.3);
+        }
+
+        /* ===== Judul ===== */
+        header h1 {
+            color: #333;
+            margin-bottom: 25px;
+            font-size: 24px;
+        }
+
+        /* ===== Foto Profil (Persegi dan Terlihat Wajah) ===== */
+        #foto-profil {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin-bottom: 20px;
+        }
+
+        #foto-profil img {
+            width: 180px;
+            height: 180px;
+            border-radius: 15px;            /* Persegi dengan sudut lembut */
+            object-fit: cover;              /* Jaga proporsi */
+            object-position: center top;    /* Geser agar wajah lebih ke tengah */
+            border: 5px solid #2575fc;
+            box-shadow: 0 0 10px rgba(37, 117, 252, 0.4);
+            transition: transform 0.3s ease, border-color 0.3s ease;
+        }
+
+        #foto-profil img:hover {
+            transform: scale(1.05);
+            border-color: #6a11cb;
+        }
+
+        /* ===== Tentang ===== */
+        #tentang h2 {
+            color: #2575fc;
+            margin-bottom: 10px;
+            font-size: 20px;
+        }
+
+        #tentang p {
+            color: #444;
+            font-size: 15px;
+            line-height: 1.6;
+            text-align: center;
+            margin: 0 10px;
+        }
+
+        /* ===== Footer ===== */
+        footer {
+            margin-top: 25px;
+            font-size: 13px;
+            color: #888;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="card">
+        <header>
+            <h1>Profil Ramzi Fitrah</h1>
+        </header>
+
+        <main>
+            <section id="foto-profil">
+                <img src="profile.png" alt="Foto Profil Ramzi Fitrah">
+            </section>
+
+            <section id="tentang">
+                <h2>Tentang Saya</h2>
+                <p>
+                    Saya adalah seorang pengembang web dan kreator visual yang memiliki ketertarikan
+                    pada desain dan teknologi. Saya senang menciptakan sesuatu yang menarik dan bermanfaat.
+                </p>
+            </section>
+        </main>
+
+        <footer>
+            <p>Hak Cipta © 2025 Ramzi Fitrah</p>
+        </footer>
+    </div>
+
+</body>
+</html>
